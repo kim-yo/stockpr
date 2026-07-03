@@ -1,0 +1,5 @@
+db_config.php
+*.sql.gz
+*.sql.zip
+*.bak
+*.log
